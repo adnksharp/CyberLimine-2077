@@ -2,10 +2,10 @@
 
 Tema para Limine inspirado em Cyberpunk 2077.
 
-<a href="README.md"><img src="https://shields.io"/></a>
-<a href="README.es.md"><img src="https://shields.io"/></a>
-<a href="README.pt.md"><img src="https://shields.io"/></a>
-<a href="README.ru.md"><img src="https://shields.io"/></a>
+<a href="README.md"><img src="https://img.shields.io/badge/ENGLISH-42e0e6?style=for-the-badge"/></a>
+<a href="README.es.md"><img src="https://img.shields.io/badge/ESPAÑOL-42e0e6?style=for-the-badge"/></a>
+<a href="README.pt.md"><img src="https://img.shields.io/badge/PORTUGUÊS-42e0e6?style=for-the-badge"/></a>
+<a href="README.ru.md"><img src="https://img.shields.io/badge/РУССКИЙ-42e0e6?style=for-the-badge"/></a>
 
 ![](./preview.png)
 
