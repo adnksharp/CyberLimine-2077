@@ -29,6 +29,8 @@ cd CyberLimine-2077
 sudo $SHELL ./install.sh
 ```
 
+![](img/out.svg)
+
 ### 4. Test your new theme
 
 
@@ -48,11 +50,11 @@ You can define a specific background image with the `-b` or `--background` optio
 sudo $SHELL ./install.sh -b /path/to/image.png
 ```
 
-For install the theme in other directory, use the `-d` or `--directory` option:
+For install the theme in other directory, use the `-d` or `--dir` option:
 
 ```shell
 sudo $SHELL ./install.sh -d /path/to/directory
 ```
 
 > [!NOTE]
-> The directory must contain a `limine` subdirectory with the `limine.conf` file.
+> Thetory must contain a `limine` subdirectory with the `limine.conf` file.
